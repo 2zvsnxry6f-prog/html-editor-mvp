@@ -2,6 +2,10 @@
 
 一个基于原生 ES Modules、无第三方运行时依赖的 HTML 可视化编辑框架，用于编辑符合组件协议的页面。
 
+## 界面预览
+
+![HTML 可视化编辑器界面](output/playwright/html-editor-mvp.png)
+
 ## 运行
 
 通过 HTTP 服务启动本目录并访问 `index.html`。当前画布仅用于框架集成验收，不属于具体业务页面。
