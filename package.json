@@ -1,0 +1,12 @@
+{
+  "name": "html-visual-editor-workspace",
+  "private": true,
+  "version": "1.5.3",
+  "type": "module",
+  "scripts": {
+    "editor": "node editor/server.mjs"
+  },
+  "dependencies": {
+    "@simonwep/pickr": "^1.10.0"
+  }
+}

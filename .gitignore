@@ -1,0 +1,6 @@
+.editor-backups/
+*.editor-tmp-*
+node_modules/
+.playwright-cli/
+.DS_Store
+*.zip
